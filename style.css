@@ -192,3 +192,7 @@ html {
 .go-to-top:hover{
     background-color: rgba(43, 45, 66, .2);
 }
+
+.important span{
+    color: red;
+}
